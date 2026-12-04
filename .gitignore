@@ -1,0 +1,12 @@
+.tools/
+tmp/
+backend/target/
+mobile/.dart_tool/
+mobile/.flutter-plugins-dependencies
+mobile/build/
+mobile/android/local.properties
+*.log
+*.iml
+.idea/
+.vscode/
+/*.pdf
